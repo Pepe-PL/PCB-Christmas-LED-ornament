@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "custom_footprints") (type "KiCad") (uri "C:/Program Files/KiCad/custom_footprints.pretty") (options "") (descr ""))
+	(lib (name "Library") (type "KiCad") (uri "C:/Users/Patryk/Documents/Library.pretty") (options "") (descr ""))
+)
