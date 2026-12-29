@@ -8,7 +8,7 @@ It's an PCB with LEDs (christmas tree) ornament made in KiCad for Hack Club Adve
 </div>
 
 ## Description
-(Christmas tree) Ornament made from a custom PCB, with 10 LEDs that blink one after another. A NE555 timer sets the pace and a CD4017 counter switches the LEDs, so there is no microcontroller and no code. You can change the speed with the onboard potentiometer.
+(Christmas tree) ornament made from a custom PCB, with 10 LEDs that blink one after another. A NE555 timer sets the pace and a CD4017 counter switches the LEDs, so there is no microcontroller and no code. You can change the speed with the onboard potentiometer.
 
 ## A bill of materials
 This board with components is meant to be assembled and soldered by yourself
