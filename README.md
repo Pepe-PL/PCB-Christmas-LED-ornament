@@ -20,3 +20,7 @@ The cost of printing 5 raw PCBs on JLCPCB is $4.00
 ![PCB in PCB Editor with f.Silkscreen layer.png]()
 
 ![PCB in Schematic Editor]()
+
+---
+
+Made with 😀 by Pepe-PL
