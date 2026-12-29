@@ -1719,145 +1719,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3V3"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+3V3"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3V3\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+3V3_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3V3_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+5V"
 			(power global)
 			(pin_numbers
@@ -2120,22 +1981,10 @@
 		(uuid "1b12a0a9-2376-4609-bafa-646a3abf7722")
 	)
 	(junction
-		(at 199.39 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2b1c20c5-d507-4d6f-982b-957850d0f9a9")
-	)
-	(junction
 		(at 199.39 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2c7e0965-b342-45fa-b488-fb0ec981b0b8")
-	)
-	(junction
-		(at 199.39 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2d28a48b-6e7d-40c9-b5e3-9413d6b8d3a6")
+		(uuid "1f96c5a8-8fae-44f6-8312-14f5bf638046")
 	)
 	(junction
 		(at 151.13 66.04)
@@ -2144,10 +1993,22 @@
 		(uuid "34c11775-6ed9-4137-b44e-c5fb4d30b64f")
 	)
 	(junction
+		(at 199.39 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3d60a362-4888-4855-87ca-5dcc77998fd6")
+	)
+	(junction
+		(at 199.39 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40a6c7a6-2779-4930-88d3-5039280ad89c")
+	)
+	(junction
 		(at 199.39 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3ef15fdb-7e9f-4cf8-9778-b5e4181ea508")
+		(uuid "5de6c42b-6043-4da7-81a5-389e4c0f3154")
 	)
 	(junction
 		(at 55.88 68.58)
@@ -2156,28 +2017,34 @@
 		(uuid "5ec488d8-fd15-4509-b1fe-a7ad536853fe")
 	)
 	(junction
+		(at 199.39 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "62f95127-a7d1-41c3-ace4-1c735529a35d")
+	)
+	(junction
+		(at 199.39 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7aaf17ed-f93d-416a-95af-524d864fe63b")
+	)
+	(junction
 		(at 199.39 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "670f95b8-74e0-4d4b-8b91-6659c2969b34")
+		(uuid "a6af722e-2b24-4973-aa35-b2f92009ebf9")
 	)
 	(junction
-		(at 199.39 83.82)
+		(at 199.39 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "881e0b67-8716-494c-904f-bd89f0dcf832")
+		(uuid "b40f7fa3-8691-434d-ba1b-b8b1c6dede9a")
 	)
 	(junction
 		(at 64.77 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bacee845-5529-4481-a519-c0016dd700ce")
-	)
-	(junction
-		(at 199.39 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bc75bb3e-77bc-4c26-83f4-e8d48e074928")
 	)
 	(junction
 		(at 83.82 78.74)
@@ -2192,22 +2059,16 @@
 		(uuid "cddbbd2f-0350-4ab7-8aab-88aec4713254")
 	)
 	(junction
-		(at 199.39 43.18)
+		(at 199.39 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d2c4e8df-c45b-4293-b8bd-38b212ede741")
+		(uuid "de74dd13-ddc2-4e9b-bb6d-2040acf3127e")
 	)
 	(junction
 		(at 71.12 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef16b816-de12-4780-b6fa-f52f67b0c9f2")
-	)
-	(junction
-		(at 199.39 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ffe795c4-64e7-41d5-ba4e-16fb4c28d946")
 	)
 	(no_connect
 		(at 176.53 86.36)
@@ -2235,13 +2096,13 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 93.98) (xy 199.39 104.14)
+			(xy 199.39 73.66) (xy 199.39 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "214c1017-0ae1-4341-931e-ecaffa08ce70")
+		(uuid "1dacc5fc-dee1-4b91-812a-7a3871b967d1")
 	)
 	(wire
 		(pts
@@ -2255,23 +2116,13 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 63.5) (xy 199.39 73.66)
+			(xy 199.39 33.02) (xy 199.39 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "26371f96-671c-462c-8a05-e9a92a49c621")
-	)
-	(wire
-		(pts
-			(xy 199.39 114.3) (xy 199.39 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "277a1823-33ca-4a95-bdba-cbfc34ddf0fd")
 	)
 	(wire
 		(pts
@@ -2285,23 +2136,23 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 43.18) (xy 199.39 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3fd0ea4f-6cb1-4397-9ccc-25ef64d439e1")
-	)
-	(wire
-		(pts
 			(xy 199.39 53.34) (xy 199.39 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5f94a8f3-27da-4f33-b570-0f9590131dd6")
+		(uuid "3c0b7bfd-1faa-4c7b-ad35-20732bd343fc")
+	)
+	(wire
+		(pts
+			(xy 199.39 104.14) (xy 199.39 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6975a273-3150-46bb-8437-4a7f75afc740")
 	)
 	(wire
 		(pts
@@ -2315,33 +2166,13 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 104.14) (xy 199.39 114.3)
+			(xy 199.39 83.82) (xy 199.39 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6a745377-e455-45cb-af88-572209a420e2")
-	)
-	(wire
-		(pts
-			(xy 199.39 73.66) (xy 199.39 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d20b214-862d-4c6a-8fe5-23958401d862")
-	)
-	(wire
-		(pts
-			(xy 199.39 124.46) (xy 199.39 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75fa1598-bdd2-4604-854c-b984fe580743")
+		(uuid "6fdb58b8-7323-426b-94c6-fc9be7c5a82f")
 	)
 	(wire
 		(pts
@@ -2415,6 +2246,26 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 43.18) (xy 199.39 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9a8b770-dfa5-4180-9718-908e2a3aa3e4")
+	)
+	(wire
+		(pts
+			(xy 199.39 114.3) (xy 199.39 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf37e4f7-6427-4f47-b20d-8c9cad5ea857")
+	)
+	(wire
+		(pts
 			(xy 64.77 69.85) (xy 71.12 69.85)
 		)
 		(stroke
@@ -2425,23 +2276,33 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 83.82) (xy 199.39 93.98)
+			(xy 199.39 63.5) (xy 199.39 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c5f18473-4433-4508-9a5e-4a0b6f793f18")
+		(uuid "bfbf0db5-0cf6-4361-ac3b-b083b8aa62c4")
 	)
 	(wire
 		(pts
-			(xy 199.39 33.02) (xy 199.39 43.18)
+			(xy 199.39 124.46) (xy 199.39 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c7ea5eb3-f946-49e7-b3d7-d526dad239e4")
+		(uuid "caad2416-d9bf-4729-b529-d14cb1943a99")
+	)
+	(wire
+		(pts
+			(xy 199.39 93.98) (xy 199.39 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf8d2f70-bf55-4f49-bb93-af66ff6ee7b1")
 	)
 	(wire
 		(pts
@@ -3061,7 +2922,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 195.58 43.18 0)
+		(at 195.58 43.18 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3072,7 +2933,7 @@
 		(fields_autoplaced yes)
 		(uuid "44567ef0-c345-420c-b91c-7a7b00f2c6aa")
 		(property "Reference" "D1"
-			(at 193.9925 36.83 0)
+			(at 197.1675 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3082,7 +2943,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 39.37 0)
+			(at 197.1675 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3233,7 +3094,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 195.58 73.66 0)
+		(at 195.58 73.66 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3244,7 +3105,7 @@
 		(fields_autoplaced yes)
 		(uuid "54ea7d65-636a-4e37-844b-649535527cde")
 		(property "Reference" "D4"
-			(at 193.9925 67.31 0)
+			(at 197.1675 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3254,7 +3115,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 69.85 0)
+			(at 197.1675 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3317,6 +3178,84 @@
 			(project "PCB-Christmas-LED-ornament"
 				(path "/8a3ba2ad-0473-46f8-ad5a-c2c5b99fe888"
 					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 96.52 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5d249ecc-182d-464e-a46f-695258a3b083")
+		(property "Reference" "#PWR011"
+			(at 96.52 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 96.52 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 96.52 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c107b0b-bbf6-4c4e-8af8-70fd46849210")
+		)
+		(instances
+			(project "PCB-Christmas-LED-ornament"
+				(path "/8a3ba2ad-0473-46f8-ad5a-c2c5b99fe888"
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -3638,7 +3577,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "0.01uF"
 			(at 87.63 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3698,7 +3637,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 195.58 124.46 0)
+		(at 195.58 124.46 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3709,7 +3648,7 @@
 		(fields_autoplaced yes)
 		(uuid "7ad604f8-fd63-4c70-a31f-918458a7213e")
 		(property "Reference" "D9"
-			(at 193.9925 118.11 0)
+			(at 197.1675 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3719,7 +3658,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 120.65 0)
+			(at 197.1675 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3789,7 +3728,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 195.58 114.3 0)
+		(at 195.58 114.3 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3800,7 +3739,7 @@
 		(fields_autoplaced yes)
 		(uuid "91a979ab-251f-4a04-a9ed-fc14dc4fedbc")
 		(property "Reference" "D8"
-			(at 193.9925 107.95 0)
+			(at 197.1675 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3810,7 +3749,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 110.49 0)
+			(at 197.1675 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3873,84 +3812,6 @@
 			(project "PCB-Christmas-LED-ornament"
 				(path "/8a3ba2ad-0473-46f8-ad5a-c2c5b99fe888"
 					(reference "D8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 96.52 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "91c8491b-c7a5-401d-93cf-d3a1a68e0239")
-		(property "Reference" "#PWR03"
-			(at 96.52 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 96.52 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 96.52 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9314bb06-7ce9-48ea-b3a4-69944827a4a4")
-		)
-		(instances
-			(project "PCB-Christmas-LED-ornament"
-				(path "/8a3ba2ad-0473-46f8-ad5a-c2c5b99fe888"
-					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -4114,7 +3975,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 195.58 33.02 0)
+		(at 195.58 33.02 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4125,7 +3986,7 @@
 		(fields_autoplaced yes)
 		(uuid "a5892dca-2a34-4f9c-9ea1-693c6267c9ac")
 		(property "Reference" "D0"
-			(at 193.9925 26.67 0)
+			(at 197.1675 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4135,7 +3996,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 29.21 0)
+			(at 197.1675 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4205,7 +4066,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 195.58 53.34 0)
+		(at 195.58 53.34 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4216,7 +4077,7 @@
 		(fields_autoplaced yes)
 		(uuid "ab9726f7-d9bc-44d7-b72b-13d5bb4e513a")
 		(property "Reference" "D2"
-			(at 193.9925 46.99 0)
+			(at 197.1675 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4226,7 +4087,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 49.53 0)
+			(at 197.1675 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4296,7 +4157,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 195.58 63.5 0)
+		(at 195.58 63.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4307,7 +4168,7 @@
 		(fields_autoplaced yes)
 		(uuid "aed6bdfb-5179-4f99-a124-fdac250d0713")
 		(property "Reference" "D3"
-			(at 193.9925 57.15 0)
+			(at 197.1675 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4317,7 +4178,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 59.69 0)
+			(at 197.1675 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4511,7 +4372,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 195.58 83.82 0)
+		(at 195.58 83.82 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4522,7 +4383,7 @@
 		(fields_autoplaced yes)
 		(uuid "b520c579-bd40-48d3-9636-c1a8ec945c33")
 		(property "Reference" "D5"
-			(at 193.9925 77.47 0)
+			(at 197.1675 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4532,7 +4393,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 80.01 0)
+			(at 197.1675 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4602,7 +4463,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 195.58 93.98 0)
+		(at 195.58 93.98 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4613,7 +4474,7 @@
 		(fields_autoplaced yes)
 		(uuid "c1ef3d81-b044-4408-9913-307ed3859ae7")
 		(property "Reference" "D6"
-			(at 193.9925 87.63 0)
+			(at 197.1675 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4623,7 +4484,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 90.17 0)
+			(at 197.1675 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4950,7 +4811,7 @@
 				)
 			)
 		)
-		(property "Value" "0.01uF"
+		(property "Value" "1uF"
 			(at 80.01 82.042 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5010,7 +4871,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 195.58 104.14 0)
+		(at 195.58 104.14 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5021,7 +4882,7 @@
 		(fields_autoplaced yes)
 		(uuid "f2109379-2725-4845-84f5-36a4f57326cc")
 		(property "Reference" "D7"
-			(at 193.9925 97.79 0)
+			(at 197.1675 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5031,7 +4892,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 193.9925 100.33 0)
+			(at 197.1675 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
