@@ -1,8 +1,14 @@
 # PCB-Christmas-LED-ornament
-It's an PCB LED (christmas tree) ornament made in KiCad for Hack Club Advent YSWS (now for PHANTOM (I was late))
+It's an PCB with LEDs (christmas tree) ornament made in KiCad for Hack Club Advent YSWS (now for PHANTOM (I was late))
+
+<div align="center">
+
+![Opis gifa](screenshots/3D_ANIMATION.gif)
+
+</div>
 
 ## Description
-(Christmas tree) Ornament made from a custom PCB, with 10 LEDs that blink one after another. A 555 timer sets the pace and a CD4017 counter switches the LEDs, so there is no microcontroller and no code. You can change the speed with the onboard potentiometer.
+(Christmas tree) Ornament made from a custom PCB, with 10 LEDs that blink one after another. A NE555 timer sets the pace and a CD4017 counter switches the LEDs, so there is no microcontroller and no code. You can change the speed with the onboard potentiometer.
 
 ## A bill of materials
 This board with components is meant to be assembled and soldered by yourself
@@ -28,4 +34,4 @@ The cost of printing 5 raw PCBs on JLCPCB is $4.00
 
 ---
 
-Made with 😀 by Pepe-PL
+Made with 😀 by Pepe-PL [2026]
