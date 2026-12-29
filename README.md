@@ -3,6 +3,16 @@ It's an PCB with LEDs (christmas tree) ornament made in KiCad for Hack Club Adve
 
 <div align="center">
 
+![Designed in KiCad](https://img.shields.io/badge/Designed_in-KiCad_10-314CB0?style=flat-square&logo=kicad&logoColor=white)
+
+![Creation time](https://img.shields.io/badge/Creation_time-3h_50min-2EA44F?style=for-the-badge)
+
+</div>
+
+### 3D model of a PCB
+
+<div align="center">
+
 ![Opis gifa](screenshots/3D_ANIMATION.gif)
 
 </div>
@@ -11,9 +21,11 @@ It's an PCB with LEDs (christmas tree) ornament made in KiCad for Hack Club Adve
 (Christmas tree) ornament made from a custom PCB, with 10 LEDs that blink one after another. A NE555 timer sets the pace and a CD4017 counter switches the LEDs, so there is no microcontroller and no code. You can change the speed with the onboard potentiometer.
 
 ## A bill of materials
-This board with components is meant to be assembled and soldered by yourself
+This board with components is meant to be assembled and soldered by yourself.
 
 The cost of printing 5 raw PCBs on JLCPCB is $4.00
+
+Of course, if you want, you can order it pre-assembled with all the parts soldered on, but it will cost you more.
 
 ## Screenshots
 
