@@ -10,10 +10,13 @@ This board with components is meant to be assembled and soldered by yourself
 The cost of printing 5 raw PCBs on JLCPCB is $4.00
 
 ##Screenshots
-![PCB in 3D Viewer]()
+
+![PCB in 3D Viewer FRONT]()
+
+![PCB in 3D Viewer BACK]()
 
 ![PCB in PCB Editor]()
 
-![Bill of Materials in JLCPCB]()
+![PCB in PCB Editor with f.Silkscreen layer.png]()
 
 ![PCB in Schematic Editor]()
