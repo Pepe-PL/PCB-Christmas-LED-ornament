@@ -14,13 +14,13 @@ The cost of printing 5 raw PCBs on JLCPCB is $4.00
 ### PCB in 3D Viewer
 | FRONT | BACK |
 |:---:|:---:|
-| ![PCB in 3D Viewer FRONT](screenshots/PCB%20in%203D%20viewer%20FRONT.png) | ![PCB in 3D Viewer BACK](screenshots/PCB%20in%203D%20viewer%20BACK.png) |
+| ![PCB in 3D Viewer FRONT](screenshots/PCB%20in%203D%20Viewer%20FRONT.png) | ![PCB in 3D Viewer BACK](screenshots/PCB%20in%203D%20Viewer%20BACK.png) |
 
 
 ### PCB in PCB Editor
 | KiCad PCB Editor | With f.silkscreen layer |
 |:---:|:---:|
-| ![PCB in PCB Editor](screenshots/PCB%20in%20PCB%20Editor.png) | ![PCB in PCB Editor with f.Silkscreen layer.png](screenshots/PCB%20in%20PCB%20Editor%20with%20f.silkscreen%20layer.png) |
+| ![PCB in PCB Editor](screenshots/PCB%20in%20PCB%20Editor.png) | ![PCB in PCB Editor with f.Silkscreen layer.png](screenshots/PCB%20in%20PCB%20Editor%20with%20f.Silkscreen%20layer.png) |
 
 
 ### PCB in Schematic Editor
